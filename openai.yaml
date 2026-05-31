@@ -1,0 +1,4 @@
+interface:
+  display_name: "Daily Global News Brief"
+  short_description: "生成带来源核验的中文全球新闻简报"
+  default_prompt: "Use $daily-global-news-brief to generate today’s Chinese global news briefing with sourced, cross-checked headlines."
